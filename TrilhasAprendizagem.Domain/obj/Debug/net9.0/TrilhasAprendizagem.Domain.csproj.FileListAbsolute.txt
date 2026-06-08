@@ -1,0 +1,12 @@
+C:\Users\utfpr\TrilhasAprendizagem\TrilhasAprendizagem\TrilhasAprendizagem.Domain\bin\Debug\net9.0\TrilhasAprendizagem.Domain.deps.json
+C:\Users\utfpr\TrilhasAprendizagem\TrilhasAprendizagem\TrilhasAprendizagem.Domain\bin\Debug\net9.0\TrilhasAprendizagem.Domain.dll
+C:\Users\utfpr\TrilhasAprendizagem\TrilhasAprendizagem\TrilhasAprendizagem.Domain\bin\Debug\net9.0\TrilhasAprendizagem.Domain.pdb
+C:\Users\utfpr\TrilhasAprendizagem\TrilhasAprendizagem\TrilhasAprendizagem.Domain\obj\Debug\net9.0\TrilhasAprendizagem.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\utfpr\TrilhasAprendizagem\TrilhasAprendizagem\TrilhasAprendizagem.Domain\obj\Debug\net9.0\TrilhasAprendizagem.Domain.AssemblyInfoInputs.cache
+C:\Users\utfpr\TrilhasAprendizagem\TrilhasAprendizagem\TrilhasAprendizagem.Domain\obj\Debug\net9.0\TrilhasAprendizagem.Domain.AssemblyInfo.cs
+C:\Users\utfpr\TrilhasAprendizagem\TrilhasAprendizagem\TrilhasAprendizagem.Domain\obj\Debug\net9.0\TrilhasAprendizagem.Domain.csproj.CoreCompileInputs.cache
+C:\Users\utfpr\TrilhasAprendizagem\TrilhasAprendizagem\TrilhasAprendizagem.Domain\obj\Debug\net9.0\TrilhasAprendizagem.Domain.dll
+C:\Users\utfpr\TrilhasAprendizagem\TrilhasAprendizagem\TrilhasAprendizagem.Domain\obj\Debug\net9.0\refint\TrilhasAprendizagem.Domain.dll
+C:\Users\utfpr\TrilhasAprendizagem\TrilhasAprendizagem\TrilhasAprendizagem.Domain\obj\Debug\net9.0\TrilhasAprendizagem.Domain.pdb
+C:\Users\utfpr\TrilhasAprendizagem\TrilhasAprendizagem\TrilhasAprendizagem.Domain\obj\Debug\net9.0\ref\TrilhasAprendizagem.Domain.dll
+C:\Users\utfpr\TrilhasAprendizagem\TrilhasAprendizagem\TrilhasAprendizagem.Domain\obj\Debug\net9.0\TrilhasAprendizagem.Domain.sourcelink.json
